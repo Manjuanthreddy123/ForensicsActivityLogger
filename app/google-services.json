@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "526089794931",
+    "project_id": "chatlogforensics",
+    "storage_bucket": "chatlogforensics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526089794931:android:4a99487d4670a485820106",
+        "android_client_info": {
+          "package_name": "com.example.chatlogforensics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL4FG1foYCLl0h7K0TzddYWa1Q_dNvhzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
